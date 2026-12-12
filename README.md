@@ -46,6 +46,10 @@ npm test
 | Vercel | Hosts the built dashboard. The hosted app replays exported results rather than invoking live models. |
 | Microsoft Foundry | Provides the architectural patterns and the planned path for live agent execution, knowledge retrieval, tracing, and evaluation. |
 
+## Next step: Controlled self-improvement
+Test whether the evidence-review agent can suggest one clearer instruction without weakening its safeguards. Keep the original instructions unchanged, then compare the original and revised versions on the same synthetic inputs. Check that the Normal case still skips diagnosis and that the Critical case with insufficient evidence still reports **Cause Unconfirmed**, remains **Pending Engineer Review**, and makes no maintenance decision. Use a separate synthetic case with enough evidence for a tentative finding to check whether the revised wording makes the evidence gap clearer.
+
+A human reviews the comparison before adopting any change. The current dashboard is a scripted replay; it does not run this comparison or update agent instructions automatically.
 ## Why the architecture is efficient and reliable
 
 The workflow uses deterministic logic for numerical checks and reserves AI reasoning for evidence assessment. Normal Cases skip diagnosis entirely, while flagged cases pass a focused finding to diagnosis so it does not repeat detection. A shared case ID connects the readings, routing decision, and review status so the workflow can be inspected as one case. The prototype demonstrates two expected outcomes: **Normal → Diagnosis Skipped** and **Critical with insufficient evidence → Cause Unconfirmed → Pending Engineer Review**.
