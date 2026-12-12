@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light;
+  --canvas: #f4f7fb;
+  --panel: #ffffff;
+  --line: #cfdae6;
+  --text-primary: #10243a;
+  --text-muted: #344b63;
+  --text-dim: #526980;
+  --blue: #1764c0;
+  --blue-pale: #e8f1fc;
+  --teal: #0b786f;
+  --teal-pale: #e4f4f1;
+  --amber: #805000;
+  --amber-pale: #fff3d8;
+  --critical: #b42318;
+  --critical-pale: #fff0ee;
+  --font-display: "Aptos Display", "Bahnschrift", "Arial Narrow", sans-serif;
+  --font-editorial: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-body: "Avenir Next", "Segoe UI Variable", "Segoe UI", sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--text-primary);
+  background: var(--canvas);
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+summary,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--panel);
+  background: var(--blue);
+}
