@@ -2,7 +2,8 @@
 
 # Build and Scale AI Agents with Microsoft Foundry- Architect level 
  
-# Aviation Predictive AI Analytics
+# Aviation Predictive AI 
+**Live dashboard:** [Open the Aviation AI demo](https://aviation-prediction.vercel.app/) — an interactive replay of synthetic cases, not a live agent deployment.
 
 Aviation Predictive AI Analytics is an agentic maintenance triage prototype. It detects abnormal pressure readings, routes flagged cases for evidence-based diagnosis, and gives engineers a draft they can inspect before making a decision. The design adapts the **ClaimSight pattern of triage followed by specialist review** to aviation: screen every case, investigate only when warranted, and leave final approval with a human.
 
